@@ -42,8 +42,15 @@ here, on a personal machine.
 
 ## Status
 
-v0.1 scaffold: survey, core, outline (with a stop for approval), master diagram, and lectures are
-written as instructions. Runnable checkpoints are not built. Published at
+v0.1.1: survey, core, outline (with a stop for approval), master diagram, and lectures are written
+as instructions. Runnable checkpoints are not built. MIT licensed.
+
+Prototype runs (2026-12-06, outline-only, on a copy of StoicPower): v0.1.0 produced a 36-lecture
+outline with crammed lectures, no planned naive versions and unchecked citations. v0.1.1 added one
+idea per lecture, a naive-version line, a short path of at most about 12 lectures, dependency-first
+ordering and a citation check; the rerun gave a 12-lecture short path, and 10 of 10 spot-checked
+citations were right. Known gap: in a sandboxed run the citation check falls back to checking by
+hand; a small bundled script that prints each cited line would make it mechanical. Published at
 github.com/DylanMorison/blueprint (public) and installed from there on the work computer. The first
 real runs will happen at work: bring back only general lessons about the method (what the outline
 got wrong, what read badly), never work code or course text.

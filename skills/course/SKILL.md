@@ -40,15 +40,32 @@ core. This becomes Section 1. Record it at the top of the outline.
 
 ## Phase 3: Teaching path
 
-Write `blueprint-course/outline.md`: sections, each holding short lectures (aim for one idea per
-lecture). For every lecture give:
-- **Problem**: what breaks or is missing without it, in one or two sentences.
-- **Adds**: the concept and the real files it introduces.
-- **Depends on**: earlier lectures it needs.
+Write `blueprint-course/outline.md`: sections, each holding short lectures. For every lecture give:
+- **Problem**: what breaks or is missing without it, in one or two sentences, as the learner would
+  run into it.
+- **Naive version**: the obvious first attempt and where it breaks. If there is no tempting wrong
+  turn, write "none" rather than inventing one.
+- **Adds**: the one idea it teaches, and the real files it introduces.
+- **Depends on**: earlier lectures whose code it actually needs.
 - **Diagram change**: the boxes or arrows it adds to the master diagram.
 
-Order lectures by dependency first and by how strongly the learner will feel the problem second.
-Git history can suggest an order, but the real history is often messier than a good lesson order.
+**One idea per lecture.** If "Adds" needs more than one idea, or more than about three named types
+or files, split it into several lectures. A section of many short lectures teaches better than a
+few crammed ones.
+
+**Order by real dependency.** Order lectures by what their code needs first and by how strongly the
+learner will feel the problem second. Sections may group by theme, but if a lecture's dependencies
+are all met earlier, ask whether it should move up instead of waiting for its theme. Git history can
+suggest an order, but the real history is often messier than a good lesson order.
+
+**Keep the first course short.** If the full outline runs past about 15 lectures, mark a **short
+path**: the core plus the few sections that explain how the project really works, at most about 12
+lectures. List everything else under "Later sections", one line each, so the user can widen the
+course on purpose. Unless told otherwise, Phases 4 and 5 cover only the short path.
+
+**Check every citation.** Before showing the outline, reopen every `path:line` you cite and confirm
+the line holds what you say. Fix it or drop it. Do not show the user a citation you have not
+checked.
 
 **Stop here and show the user the outline.** Ask whether the order teaches well before writing
 lectures. If `--outline-only` was given, end the run here.

@@ -33,3 +33,7 @@ The course is written to `blueprint-course/` in that repo. Nothing is uploaded o
 ## Status
 
 Early (v0.1). See [docs/design.md](docs/design.md) for the method, pipeline and roadmap.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
