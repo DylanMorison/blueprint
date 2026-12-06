@@ -43,5 +43,7 @@ here, on a personal machine.
 ## Status
 
 v0.1 scaffold: survey, core, outline (with a stop for approval), master diagram, and lectures are
-written as instructions. Runnable checkpoints are not built. The first prototype run, one section on
-one codebase, is next; which codebase to use is still undecided.
+written as instructions. Runnable checkpoints are not built. Published at
+github.com/DylanMorison/blueprint (public) and installed from there on the work computer. The first
+real runs will happen at work: bring back only general lessons about the method (what the outline
+got wrong, what read badly), never work code or course text.
