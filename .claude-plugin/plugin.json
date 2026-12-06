@@ -1,0 +1,9 @@
+{
+  "name": "blueprint",
+  "version": "0.1.0",
+  "description": "Turn any codebase into a diagram-first course that rebuilds the project from scratch, one problem at a time.",
+  "author": {
+    "name": "Dylan Morison"
+  },
+  "keywords": ["learning", "onboarding", "course", "diagrams", "codebase"]
+}

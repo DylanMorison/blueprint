@@ -1,0 +1,17 @@
+{
+  "name": "blueprint",
+  "owner": {
+    "name": "Dylan Morison"
+  },
+  "metadata": {
+    "description": "Marketplace for the blueprint plugin",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "blueprint",
+      "description": "Turn any codebase into a diagram-first course that rebuilds the project from scratch, one problem at a time.",
+      "source": "./"
+    }
+  ]
+}
